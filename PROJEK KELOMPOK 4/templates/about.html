@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% block title %}TENTANG KAMI{% endblock %}
+{% block body %}
+
+<section class="py-5 bg-gradient-hero text-dark">
+    <div class="container text-center text-white fade-in">
+        <h1 class="fw-bold">Tentang Pet Shop Megah</h1>
+        <p class="lead">Menjadi toko hewan terpercaya sejak minggu kemarin.</p>
+    </div>
+</section>
+
+<section class="py-5 bg-gradient-hero">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6 fade-in">
+                <img src="{{ url_for('static', filename='img/Tentangkami.jpg') }}"
+                     class="img-fluid rounded shadow" alt="Tentang Kami">
+            </div>
+
+            <div class="col-md-6 fade-in">
+                <h3 class="fw-bold">Siapa Kami?</h3>
+                <p>
+                    Pet Shop Megah menyediakan kebutuhan hewan seperti makanan, vitamin, mainan, kandang,
+                    dan berbagai perlengkapan penting lainnya.
+                </p>
+                <p>
+                    Dengan pelayanan ramah dan produk lengkap, kami berkomitmen menjadi tempat terbaik
+                    bagi pecinta hewan peliharaan.
+                </p>
+            </div>
+        </div>
+    <div class="container">
+        <h1 class="fw-bold text-center mb-4 mt-5 fade-in">Tim Kami</h1>
+
+        <div class="row g-4 justify-content-center fade-in">
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <a href="https://www.instagram.com/lanvinzz_/">
+                    <img src="{{ url_for('static', filename='img/alvinpoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Alvin Al Aziz">
+                    </a>
+                    <h5 class="fw-bold">Alvin Al Aziz</h5>
+                    <small class="text-muted">Pet Groomer</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/astutipoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Astuti">
+                    <h5 class="fw-bold">Astuti</h5>
+                        <small class="text-muted">Owner Pet Shop MEGAH</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/tegarpoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Tegar Addinia P">
+                    <h5 class="fw-bold">Tegar Addinia P</h5>
+                    <small class="text-muted">Frontend Developer</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <a href="https://www.instagram.com/yunrl0_/">
+                    <img src="{{ url_for('static', filename='img/yunuspoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="yunus">
+                    </a>
+                    <h5 class="fw-bold">Yunus Raul Rinzani</h5>
+                    <small class="text-muted">Dokter Hewan</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/faizpoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Faiz">
+                    <h5 class="fw-bold">Faiz Majid</h5>
+                    <small class="text-muted">Backend Developer</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/erlanggapoto2.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Erlangga">
+                    <h5 class="fw-bold">Erlangga Wahyutama Fitra</h5>
+                    <small class="text-muted">Pet Sitter</small>
+                </div>
+            </div>
+
+            
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/allepoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Alle">
+                    <h5 class="fw-bold">Alleizandro Limhianto P</h5>
+                    <small class="text-muted">Asisten Dokter Hewan</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/naufalpoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Azis">
+                    <h5 class="fw-bold">Naufal Azis</h5>
+                    <small class="text-muted">Trainer Hewan</small>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center shadow-sm p-3 team-card">
+                    <img src="{{ url_for('static', filename='img/dapapoto.jpg') }}"
+                         class="team-avatar mx-auto mb-3" alt="Daffa">
+                    <h5 class="fw-bold">Ahdan Daffa</h5>
+                    <small class="text-muted">Pet Shop Crew</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</section>
+{% endblock %}
+ 

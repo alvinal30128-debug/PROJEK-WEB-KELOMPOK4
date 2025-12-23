@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}PET SHOP MEGAH{% endblock %}
+{% block body %}
+
+<!--hero-->
+<section class="py-5 bg-gradient-hero text-white hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-5 fade-in">
+                <h1 class="display-4 fw-bold">Pet Shop MEGAH</h1>
+                <p class="lead mt-3">
+                    Toko perlengkapan hewan terpercaya untuk kebutuhan kucing dan anjing Anda.
+                </p>
+                <a href="/products" class="btn btn-success btn-lg mt-3">Lihat Produk</a>
+            </div>
+
+            <div class="col-md-7 fade-in">
+                <img src="{{ url_for('static', filename='img/BannerPetshop.jpg') }}"
+                     class="img-fluid rounded shadow hero-img" alt="Petshop Banner">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--section pada keunggulan-->
+<section class="py-4 bg-gradient-accent">
+    <div class="container text-center fade-in">
+        <h2 class="fw-bold mb-4 mt-5">Mengapa Memilih Kami?</h2>
+
+        <div class="row g-4 fade-in">
+
+            <div class="col-md-4">
+                <div class="p-4 bg-white rounded shadow-sm h-100 hover-card bg">
+                    <h4><i class="fa-solid fa-dog"></i> Produk Berkualitas</h4>
+                    <p>Pilihan makanan dan perlengkapan terbaik untuk peliharaan Anda.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 bg-white rounded shadow-sm h-100 hover-card">
+                    <h4><i class="fa-solid fa-paw"></i> Harga Terjangkau</h4>
+                    <p>Produk premium dengan harga ramah di kantong.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 bg-white rounded shadow-sm h-100 hover-card">
+                    <h4><i class="fa-solid fa-heart"></i> Pelayanan Ramah</h4>
+                    <p>Kami siap membantu memilih produk terbaik untuk hewan kesayangan Anda.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
